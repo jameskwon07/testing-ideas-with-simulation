@@ -1,0 +1,422 @@
+[
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0,
+  "meetings_inside_own_camp": 0.4993,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0,
+  "meetings_inside_own_camp": 0.5001,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 0,
+  "middle": 90,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.05,
+  "meetings_inside_own_camp": 0.5195,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.05,
+  "meetings_inside_own_camp": 0.5197,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 0,
+  "middle": 90,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.1,
+  "meetings_inside_own_camp": 0.5449,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.1,
+  "meetings_inside_own_camp": 0.5452,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 0,
+  "middle": 90,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.15,
+  "meetings_inside_own_camp": 0.5699,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.15,
+  "meetings_inside_own_camp": 0.5701,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 0,
+  "middle": 90,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.2,
+  "meetings_inside_own_camp": 0.5945,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.2,
+  "meetings_inside_own_camp": 0.5952,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 0,
+  "middle": 90,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.25,
+  "meetings_inside_own_camp": 0.6201,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.25,
+  "meetings_inside_own_camp": 0.6201,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 0,
+  "middle": 90,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.3,
+  "meetings_inside_own_camp": 0.645,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.3,
+  "meetings_inside_own_camp": 0.6452,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 0,
+  "middle": 90,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.35,
+  "meetings_inside_own_camp": 0.6698,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.35,
+  "meetings_inside_own_camp": 0.6697,
+  "worlds": 90,
+  "one extreme": 89,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 1
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.4,
+  "meetings_inside_own_camp": 0.695,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.4,
+  "meetings_inside_own_camp": 0.6953,
+  "worlds": 90,
+  "one extreme": 21,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 69
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.45,
+  "meetings_inside_own_camp": 0.7199,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.45,
+  "meetings_inside_own_camp": 0.7201,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 90
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.5,
+  "meetings_inside_own_camp": 0.7449,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.5,
+  "meetings_inside_own_camp": 0.7447,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 90
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.55,
+  "meetings_inside_own_camp": 0.7699,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.55,
+  "meetings_inside_own_camp": 0.7697,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 8,
+  "middle": 0,
+  "other": 82
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.6,
+  "meetings_inside_own_camp": 0.7949,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.6,
+  "meetings_inside_own_camp": 0.795,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 56,
+  "middle": 0,
+  "other": 34
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.65,
+  "meetings_inside_own_camp": 0.8203,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.65,
+  "meetings_inside_own_camp": 0.8199,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 86,
+  "middle": 0,
+  "other": 4
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.7,
+  "meetings_inside_own_camp": 0.8449,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.7,
+  "meetings_inside_own_camp": 0.8448,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 90,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.75,
+  "meetings_inside_own_camp": 0.8701,
+  "worlds": 90,
+  "one extreme": 90,
+  "two extremes": 0,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.75,
+  "meetings_inside_own_camp": 0.87,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 90,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.8,
+  "meetings_inside_own_camp": 0.8951,
+  "worlds": 90,
+  "one extreme": 85,
+  "two extremes": 5,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.8,
+  "meetings_inside_own_camp": 0.8949,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 90,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.85,
+  "meetings_inside_own_camp": 0.9199,
+  "worlds": 90,
+  "one extreme": 66,
+  "two extremes": 24,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.85,
+  "meetings_inside_own_camp": 0.92,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 90,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.9,
+  "meetings_inside_own_camp": 0.9449,
+  "worlds": 90,
+  "one extreme": 48,
+  "two extremes": 42,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.9,
+  "meetings_inside_own_camp": 0.945,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 90,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 0.95,
+  "meetings_inside_own_camp": 0.97,
+  "worlds": 90,
+  "one extreme": 27,
+  "two extremes": 63,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 0.95,
+  "meetings_inside_own_camp": 0.97,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 90,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from 50",
+  "paired_inside_own_camp": 1,
+  "meetings_inside_own_camp": 0.9947,
+  "worlds": 90,
+  "one extreme": 12,
+  "two extremes": 78,
+  "middle": 0,
+  "other": 0
+ },
+ {
+  "rule": "away from the other camp",
+  "paired_inside_own_camp": 1,
+  "meetings_inside_own_camp": 0.9954,
+  "worlds": 90,
+  "one extreme": 0,
+  "two extremes": 90,
+  "middle": 0,
+  "other": 0
+ }
+]
